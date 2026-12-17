@@ -1,6 +1,6 @@
 name = "jsp1049"
 version = "0.1.0"
-defaultTargets = ["JSP1049", "Proof"]
+defaultTargets = ["JSP1049", "Proof", "Submission"]
 
 [leanOptions]
 autoImplicit = false
@@ -21,3 +21,6 @@ globs = ["JSP1049", "JSP1049.+"]
 
 [[lean_lib]]
 name = "Proof"
+
+[[lean_lib]]
+name = "Submission"
